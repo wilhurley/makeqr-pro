@@ -116,7 +116,7 @@ export default function PrivacyPage() {
           <section>
             <div className="bg-gray-50 rounded-lg p-4 mt-3 text-sm">
               <p className="font-medium text-gray-900">Ridgeline Apps LLC</p>
-              <p>Wheelersburg, OH 45694</p>
+              <p>PO Box 172, Wheelersburg, OH 45694</p>
               <p>
                 Email: 
                 <a href={`mailto:${CONTACT_EMAIL}`} className="text-indigo-600">{CONTACT_EMAIL}</a>
