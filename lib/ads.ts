@@ -81,3 +81,12 @@ export function shouldLoadAds(
   const b = body as { pro: unknown; ads?: unknown };
   return b.pro === false && b.ads === true;
 }
+
+/**
+ * Legal (2026-12-14): every ad request is non-personalized. Must be set on the
+ * `adsbygoogle` array BEFORE adsbygoogle.js loads. Pure so it can be tested.
+ */
+export function requestNonPersonalizedAds(target: { adsbygoogle?: unknown[] & { requestNonPersonalizedAds?: number } }): void {
+  const queue = (target.adsbygoogle = target.adsbygoogle || ([] as unknown[]));
+  (queue as { requestNonPersonalizedAds?: number }).requestNonPersonalizedAds = 1;
+}

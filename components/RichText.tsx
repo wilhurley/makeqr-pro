@@ -15,7 +15,7 @@ export function RichText({ text }: { text: string }) {
         const link = LINKS[chunk];
         if (!link) return <span key={index}>{chunk}</span>;
         return (
-          <Link key={index} href={link.href} className="text-indigo-600 hover:underline">
+          <Link key={index} href={link.href} className="text-indigo-600 underline">
             {link.label}
           </Link>
         );

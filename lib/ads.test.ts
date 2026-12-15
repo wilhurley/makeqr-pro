@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { AD_RESTRICTED_COUNTRIES, adsAllowedForCountry, adsAllowedForRequest, isCheckoutReturn, shouldLoadAds } from "./ads.ts";
+import { AD_RESTRICTED_COUNTRIES, adsAllowedForCountry, adsAllowedForRequest, isCheckoutReturn, requestNonPersonalizedAds, shouldLoadAds } from "./ads.ts";
 
 describe("ads gating", () => {
   it("loads ads only on an explicit successful not-Pro answer", () => {
@@ -76,5 +76,16 @@ describe("ad region policy (no AdSense in the EEA, UK or Switzerland)", () => {
     assert.equal(adsAllowedForRequest("DE", "US"), false); // Vercel says EEA
     assert.equal(adsAllowedForRequest(null, "US"), false); // Vercel unknown
     assert.equal(adsAllowedForRequest(null, null), false);
+  });
+});
+
+describe("non-personalized ads", () => {
+  it("sets requestNonPersonalizedAds = 1 on a fresh or existing adsbygoogle queue", () => {
+    const fresh: { adsbygoogle?: unknown[] & { requestNonPersonalizedAds?: number } } = {};
+    requestNonPersonalizedAds(fresh);
+    assert.equal(fresh.adsbygoogle?.requestNonPersonalizedAds, 1);
+    const existing = { adsbygoogle: [] as unknown[] & { requestNonPersonalizedAds?: number } };
+    requestNonPersonalizedAds(existing);
+    assert.equal(existing.adsbygoogle.requestNonPersonalizedAds, 1);
   });
 });

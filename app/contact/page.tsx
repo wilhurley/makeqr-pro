@@ -26,9 +26,9 @@ export default function ContactPage() {
             help, billing, privacy or data requests. For billing questions, include the email on your Stripe receipt.
           </p>
           <ul className="list-disc pl-6 space-y-1">
-            <li><Link href="/refund" className="text-indigo-600">Refund &amp; cancellation policy</Link></li>
-            <li><Link href="/privacy" className="text-indigo-600">Privacy policy</Link></li>
-            <li><Link href="/terms" className="text-indigo-600">Terms of service</Link></li>
+            <li><Link href="/refund" className="text-indigo-600 underline">Refund &amp; cancellation policy</Link></li>
+            <li><Link href="/privacy" className="text-indigo-600 underline">Privacy policy</Link></li>
+            <li><Link href="/terms" className="text-indigo-600 underline">Terms of service</Link></li>
           </ul>
         </div>
       </div>

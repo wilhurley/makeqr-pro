@@ -40,22 +40,22 @@ export default function PricingPage() {
               Pro will unlock WiFi, Email, Phone, SMS and Contact codes, logo overlay, bulk generation, SVG export and
               sizes up to 1024px. When it launches, Pro will be a monthly subscription billed by Stripe that renews
               automatically until you cancel, and the price you pay will be the one shown at Stripe checkout. To hear
-              when it opens, email <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600">{SUPPORT_EMAIL}</a>.
+              when it opens, email <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600 underline">{SUPPORT_EMAIL}</a>.
             </p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Cancelling and refunds</h2>
             <p>
               When Pro launches, you&apos;ll be able to cancel anytime, and Pro will stay on until the end of the period you already paid for. See the{" "}
-              <Link href="/refund" className="text-indigo-600">Refund &amp; Cancellation Policy</Link> and the{" "}
-              <Link href="/terms" className="text-indigo-600">Terms</Link>.
+              <Link href="/refund" className="text-indigo-600 underline">Refund &amp; Cancellation Policy</Link> and the{" "}
+              <Link href="/terms" className="text-indigo-600 underline">Terms</Link>.
             </p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Who sells Pro</h2>
             <p>
               MakeQR Pro is operated by {COMPANY}, {COMPANY_LOCATION}. Questions:{" "}
-              <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600">{SUPPORT_EMAIL}</a>.
+              <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600 underline">{SUPPORT_EMAIL}</a>.
             </p>
           </section>
         </div>

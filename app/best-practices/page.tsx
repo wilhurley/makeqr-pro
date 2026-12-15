@@ -93,11 +93,11 @@ export default function BestPracticesPage() {
         </div>
 
         <p className="mt-10 text-sm text-gray-600">
-          Ready to make one? Use the <Link href="/" className="text-indigo-600 hover:underline">generator</Link>.
+          Ready to make one? Use the <Link href="/" className="text-indigo-600 underline">generator</Link>.
           Menus, signs, and events each have a short page:{" "}
-          <Link href="/qr-code-for/menu" className="text-indigo-600 hover:underline">menu</Link>,{" "}
-          <Link href="/qr-code-for/real-estate-sign" className="text-indigo-600 hover:underline">real estate sign</Link>,{" "}
-          <Link href="/qr-code-for/event" className="text-indigo-600 hover:underline">event</Link>.
+          <Link href="/qr-code-for/menu" className="text-indigo-600 underline">menu</Link>,{" "}
+          <Link href="/qr-code-for/real-estate-sign" className="text-indigo-600 underline">real estate sign</Link>,{" "}
+          <Link href="/qr-code-for/event" className="text-indigo-600 underline">event</Link>.
         </p>
       </div>
       <SiteFooter />
