@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { afterEach, describe, it } from "node:test";
+import { fileURLToPath } from "node:url";
 import { normalizeEmail } from "./email.ts";
 import { formatProPrice, getProPriceCents, proPriceAmount } from "./pricing.ts";
 import {
@@ -147,7 +148,7 @@ describe("price config", () => {
     // The "existing subscribers keep their current price" note lives in lib/pricing.ts.
     const pricing = readFileSync(new URL("./pricing.ts", import.meta.url), "utf8");
     assert.match(pricing, /existing subscribers keep their\n \* current price/);
-    const root = new URL("..", import.meta.url).pathname;
+    const root = fileURLToPath(new URL("..", import.meta.url));
     const hits: string[] = [];
     const walk = (dir: string) => {
       for (const name of readdirSync(dir)) {
