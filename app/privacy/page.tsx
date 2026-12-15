@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "December 14, 2026";
+const LAST_UPDATED = "December 15, 2026";
 const CONTACT_EMAIL = SUPPORT_EMAIL;
 const SITE_URL = "https://makeqr.pro";
 
@@ -74,6 +74,7 @@ export default function PrivacyPage() {
               <li>To check and manage your subscription with Stripe.</li>
               <li>To answer support email.</li>
               <li>To prevent abuse.</li>
+              <li>To measure site traffic in aggregate.</li>
               <li>To show ads on free pages.</li>
             </ul>
             <p className="mt-3">We don&apos;t sell your personal information, and we don&apos;t share it for cross-context behavioral advertising.</p>
