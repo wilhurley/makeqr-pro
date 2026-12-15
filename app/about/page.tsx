@@ -52,7 +52,7 @@ export default function AboutPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Who runs it</h2>
             <p>
               {COMPANY}, in {COMPANY_LOCATION}. {FOUNDER} is the founder. Another thing we make is{" "}
-              <a href="https://snap.vin/" className="text-indigo-600 hover:underline">Snap.VIN</a>, a free VIN decoder.
+              <a href="https://snap.vin/" className="text-indigo-600 underline">Snap.VIN</a>, a free VIN decoder.
             </p>
           </section>
 
@@ -60,10 +60,10 @@ export default function AboutPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Contact</h2>
             <p>
               Email{" "}
-              <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600 hover:underline">{SUPPORT_EMAIL}</a>.
-              The <Link href="/terms" className="text-indigo-600 hover:underline">terms</Link> and{" "}
-              <Link href="/privacy" className="text-indigo-600 hover:underline">privacy policy</Link> are short on purpose. Printing help is on the{" "}
-              <Link href="/best-practices" className="text-indigo-600 hover:underline">best practices</Link> page.
+              <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600 underline">{SUPPORT_EMAIL}</a>.
+              The <Link href="/terms" className="text-indigo-600 underline">terms</Link> and{" "}
+              <Link href="/privacy" className="text-indigo-600 underline">privacy policy</Link> are short on purpose. Printing help is on the{" "}
+              <Link href="/best-practices" className="text-indigo-600 underline">best practices</Link> page.
             </p>
           </section>
         </div>

@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "October 24, 2026";
+const LAST_UPDATED = "December 14, 2026";
 const CONTACT_EMAIL = SUPPORT_EMAIL;
 const SITE_URL = "https://makeqr.pro";
 
@@ -39,7 +39,7 @@ export default function PrivacyPage() {
             <p>
               MakeQR Pro (makeqr.pro) is operated by <strong>Ridgeline Apps LLC, an Ohio limited liability company</strong>,
               Wheelersburg, Ohio (&quot;we,&quot; &quot;us&quot;). Questions: 
-              <a href={`mailto:${CONTACT_EMAIL}`} className="text-indigo-600">{CONTACT_EMAIL}</a>.
+              <a href={`mailto:${CONTACT_EMAIL}`} className="text-indigo-600 underline">{CONTACT_EMAIL}</a>.
             </p>
           </section>
 
@@ -59,9 +59,9 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-3">Advertising (free pages only)</h2>
             <p>Free pages show Google AdSense ads. Pro users don&apos;t load the ad script.</p>
             <ul className="list-disc pl-5 space-y-1 mt-3">
-              <li>Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to this website or other websites.</li>
-              <li>Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the Internet.</li>
-              <li>You can opt out of personalized advertising at <a href="https://adssettings.google.com" className="text-indigo-600" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a> or <a href="https://www.aboutads.info" className="text-indigo-600" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.</li>
+              <li>We ask Google to show only non-personalized ads on this site (<code>requestNonPersonalizedAds=1</code>). Ads are based on the page you are viewing, not on your browsing history.</li>
+              <li>Google may still use cookies or similar technology for ad delivery, frequency capping and reporting. See <a href="https://policies.google.com/technologies/ads" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">how Google uses data from sites that use its services</a>.</li>
+              <li>You can opt out of personalized advertising at <a href="https://adssettings.google.com" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a> or <a href="https://www.aboutads.info" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.</li>
               <li>If you&apos;re in the EEA, the UK or Switzerland, or we can&apos;t tell where you are, we don&apos;t load Google AdSense at all. You see no ads, and no ad cookies are set.</li>
             </ul>
           </section>
@@ -75,15 +75,15 @@ export default function PrivacyPage() {
               <li>To prevent abuse.</li>
               <li>To show ads on free pages.</li>
             </ul>
-            <p className="mt-3">We <strong>don&apos;t sell</strong> your personal information.</p>
+            <p className="mt-3">We <strong>don&apos;t sell or share</strong> your personal information.</p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">Sharing</h2>
             <p>
-              We share information only with the services that run the site (<a href="https://stripe.com/privacy" className="text-indigo-600" target="_blank" rel="noopener noreferrer">Stripe</a>, 
-              <a href="https://vercel.com/legal/privacy-policy" className="text-indigo-600" target="_blank" rel="noopener noreferrer">Vercel</a>, <a href="https://www.cloudflare.com/privacypolicy/" className="text-indigo-600" target="_blank" rel="noopener noreferrer">Cloudflare</a>, 
-              <a href="https://policies.google.com/privacy" className="text-indigo-600" target="_blank" rel="noopener noreferrer">Google AdSense</a> on free pages), or when the law requires it.
+              We share information only with the services that run the site (<a href="https://stripe.com/privacy" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">Stripe</a>, 
+              <a href="https://vercel.com/legal/privacy-policy" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">Vercel</a>, <a href="https://www.cloudflare.com/privacypolicy/" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">Cloudflare</a>, 
+              <a href="https://policies.google.com/privacy" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">Google AdSense</a> on free pages), or when the law requires it.
             </p>
           </section>
 
@@ -99,7 +99,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">Your choices</h2>
             <p>
-              Email us at <a href={`mailto:${CONTACT_EMAIL}`} className="text-indigo-600">{CONTACT_EMAIL}</a> to access, correct or delete information we hold, or to cancel Pro. Cancelling is also available through Manage billing.
+              Email us at <a href={`mailto:${CONTACT_EMAIL}`} className="text-indigo-600 underline">{CONTACT_EMAIL}</a> to access, correct or delete information we hold, or to cancel Pro. Cancelling is also available through Manage billing.
             </p>
           </section>
 
@@ -119,9 +119,9 @@ export default function PrivacyPage() {
               <p>PO Box 172, Wheelersburg, OH 45694</p>
               <p>
                 Email: 
-                <a href={`mailto:${CONTACT_EMAIL}`} className="text-indigo-600">{CONTACT_EMAIL}</a>
+                <a href={`mailto:${CONTACT_EMAIL}`} className="text-indigo-600 underline">{CONTACT_EMAIL}</a>
               </p>
-              <p>Website: <a href={SITE_URL} className="text-indigo-600">{SITE_URL}</a></p>
+              <p>Website: <a href={SITE_URL} className="text-indigo-600 underline">{SITE_URL}</a></p>
             </div>
           </section>
         </div>

@@ -403,7 +403,7 @@ export default function QrGenerator({
         <div className="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold text-sm">Q</div>
-            <span className="font-bold text-gray-900 dark:text-white text-lg">MakeQR<span className="text-indigo-600">.pro</span></span>
+            <span className="font-bold text-gray-900 dark:text-white text-lg">MakeQR<span className="text-indigo-600 underline">.pro</span></span>
             {isPro
               ? <span className="text-xs bg-gradient-to-r from-indigo-500 to-purple-500 text-white px-2 py-0.5 rounded-full font-medium">PRO</span>
               : <span className="text-xs bg-indigo-100 text-indigo-700 dark:bg-indigo-900 dark:text-indigo-300 px-2 py-0.5 rounded-full font-medium">Free</span>
@@ -493,13 +493,13 @@ export default function QrGenerator({
 
             <div className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-800 p-4 shadow-sm space-y-3">
               <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Content</p>
-              {type === "url"   && <input className={inputClass} type="url" placeholder="https://yourwebsite.com" value={url} onChange={e => setUrl(e.target.value)} />}
-              {type === "text"  && <textarea className={inputClass} rows={4} placeholder="Enter any text..." value={text} onChange={e => setText(e.target.value)} />}
-              {type === "email" && (<><input className={inputClass} type="email" placeholder="email@example.com" value={email} onChange={e => setEmail(e.target.value)} /><input className={inputClass} type="text" placeholder="Subject (optional)" value={emailSubject} onChange={e => setEmailSubject(e.target.value)} /></>)}
-              {type === "phone" && <input className={inputClass} type="tel" placeholder="+1 (555) 000-0000" value={phone} onChange={e => setPhone(e.target.value)} />}
-              {type === "sms"   && (<><input className={inputClass} type="tel" placeholder="Phone number" value={smsPhone} onChange={e => setSmsPhone(e.target.value)} /><textarea className={inputClass} rows={3} placeholder="Message (optional)" value={smsMsg} onChange={e => setSmsMsg(e.target.value)} /></>)}
-              {type === "wifi"  && (<><input className={inputClass} type="text" placeholder="Network name (SSID)" value={wifi.ssid} onChange={e => setWifi(w => ({ ...w, ssid: e.target.value }))} /><input className={inputClass} type="text" placeholder="Password" value={wifi.password} onChange={e => setWifi(w => ({ ...w, password: e.target.value }))} /><select className={inputClass} value={wifi.encryption} onChange={e => setWifi(w => ({ ...w, encryption: e.target.value }))}><option value="WPA">WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">No Password</option></select></>)}
-              {type === "vcard" && (<><input className={inputClass} type="text" placeholder="Full name *" value={vcard.name} onChange={e => setVcard(v => ({ ...v, name: e.target.value }))} /><input className={inputClass} type="text" placeholder="Company" value={vcard.company} onChange={e => setVcard(v => ({ ...v, company: e.target.value }))} /><input className={inputClass} type="tel" placeholder="Phone" value={vcard.phone} onChange={e => setVcard(v => ({ ...v, phone: e.target.value }))} /><input className={inputClass} type="email" placeholder="Email" value={vcard.email} onChange={e => setVcard(v => ({ ...v, email: e.target.value }))} /><input className={inputClass} type="url" placeholder="Website" value={vcard.website} onChange={e => setVcard(v => ({ ...v, website: e.target.value }))} /></>)}
+              {type === "url"   && <input className={inputClass} type="url" placeholder="https://yourwebsite.com" aria-label="Website URL" value={url} onChange={e => setUrl(e.target.value)} />}
+              {type === "text"  && <textarea aria-label="Text to encode" className={inputClass} rows={4} placeholder="Enter any text..." value={text} onChange={e => setText(e.target.value)} />}
+              {type === "email" && (<><input className={inputClass} type="email" placeholder="email@example.com" aria-label="Email address" value={email} onChange={e => setEmail(e.target.value)} /><input className={inputClass} type="text" placeholder="Subject (optional)" aria-label="Email subject (optional)" value={emailSubject} onChange={e => setEmailSubject(e.target.value)} /></>)}
+              {type === "phone" && <input aria-label="Phone number" className={inputClass} type="tel" placeholder="+1 (555) 000-0000" value={phone} onChange={e => setPhone(e.target.value)} />}
+              {type === "sms"   && (<><input className={inputClass} type="tel" placeholder="Phone number" aria-label="Phone number" value={smsPhone} onChange={e => setSmsPhone(e.target.value)} /><textarea className={inputClass} rows={3} placeholder="Message (optional)" aria-label="Message (optional)" value={smsMsg} onChange={e => setSmsMsg(e.target.value)} /></>)}
+              {type === "wifi"  && (<><input className={inputClass} type="text" placeholder="Network name (SSID)" aria-label="Network name (SSID)" value={wifi.ssid} onChange={e => setWifi(w => ({ ...w, ssid: e.target.value }))} /><input className={inputClass} type="text" placeholder="Password" aria-label="Wi-Fi password" value={wifi.password} onChange={e => setWifi(w => ({ ...w, password: e.target.value }))} /><select aria-label="Wi-Fi security type" className={inputClass} value={wifi.encryption} onChange={e => setWifi(w => ({ ...w, encryption: e.target.value }))}><option value="WPA">WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">No Password</option></select></>)}
+              {type === "vcard" && (<><input className={inputClass} type="text" placeholder="Full name *" aria-label="Full name (required)" value={vcard.name} onChange={e => setVcard(v => ({ ...v, name: e.target.value }))} /><input className={inputClass} type="text" placeholder="Company" aria-label="Company" value={vcard.company} onChange={e => setVcard(v => ({ ...v, company: e.target.value }))} /><input className={inputClass} type="tel" placeholder="Phone" aria-label="Phone" value={vcard.phone} onChange={e => setVcard(v => ({ ...v, phone: e.target.value }))} /><input className={inputClass} type="email" placeholder="Email" aria-label="Email" value={vcard.email} onChange={e => setVcard(v => ({ ...v, email: e.target.value }))} /><input className={inputClass} type="url" placeholder="Website" aria-label="Website" value={vcard.website} onChange={e => setVcard(v => ({ ...v, website: e.target.value }))} /></>)}
             </div>
 
             <div className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-800 p-4 shadow-sm">
@@ -509,22 +509,22 @@ export default function QrGenerator({
                   <label className="text-xs text-gray-500 mb-1.5 block">QR Color</label>
                   <div className="flex items-center gap-2 flex-wrap">
                     {COLORS.map(c => (
-                      <button key={c} onClick={() => setFgColor(c)}
+                      <button key={c} type="button" aria-label={`QR color ${c}`} aria-pressed={fgColor === c} onClick={() => setFgColor(c)}
                         className={`w-7 h-7 rounded-lg border-2 transition-transform hover:scale-110 ${fgColor === c ? "border-indigo-500 scale-110" : "border-transparent"}`}
                         style={{ backgroundColor: c }} />
                     ))}
-                    <input type="color" value={fgColor} onChange={e => setFgColor(e.target.value)} className="w-7 h-7 rounded-lg cursor-pointer border border-gray-200" />
+                    <input type="color" aria-label="Custom QR color" value={fgColor} onChange={e => setFgColor(e.target.value)} className="w-7 h-7 rounded-lg cursor-pointer border border-gray-200" />
                   </div>
                 </div>
                 <div>
                   <label className="text-xs text-gray-500 mb-1.5 block">Background</label>
                   <div className="flex items-center gap-2">
                     {["#ffffff","#f8fafc","#fef9c3","#fee2e2","#dbeafe"].map(c => (
-                      <button key={c} onClick={() => setBgColor(c)}
+                      <button key={c} type="button" aria-label={`Background color ${c}`} aria-pressed={bgColor === c} onClick={() => setBgColor(c)}
                         className={`w-7 h-7 rounded-lg border-2 transition-transform hover:scale-110 ${bgColor === c ? "border-indigo-500 scale-110" : "border-gray-200"}`}
                         style={{ backgroundColor: c }} />
                     ))}
-                    <input type="color" value={bgColor} onChange={e => setBgColor(e.target.value)} className="w-7 h-7 rounded-lg cursor-pointer border border-gray-200" />
+                    <input type="color" aria-label="Custom background color" value={bgColor} onChange={e => setBgColor(e.target.value)} className="w-7 h-7 rounded-lg cursor-pointer border border-gray-200" />
                   </div>
                 </div>
               </div>
@@ -533,7 +533,7 @@ export default function QrGenerator({
                   Size: <span className="font-semibold text-gray-700 dark:text-gray-300">{Math.min(size, isPro ? 1024 : 512)}×{Math.min(size, isPro ? 1024 : 512)}px</span>
                   {!isPro && size > 512 && <span className="text-indigo-500 ml-1">(unlock up to 1024px with Pro)</span>}
                 </label>
-                <input type="range" min={128} max={isPro ? 1024 : 512} step={32} value={size}
+                <input type="range" aria-label="QR code size in pixels" min={128} max={isPro ? 1024 : 512} step={32} value={size}
                   onChange={e => setSize(Number(e.target.value))} className="w-full accent-indigo-600" />
               </div>
 
@@ -541,7 +541,7 @@ export default function QrGenerator({
                 <div className="mt-4">
                   <label className="text-xs text-gray-500 mb-1.5 block">Logo in center (Pro)</label>
                   <div className="flex items-center gap-3">
-                    <input type="file" accept="image/*" onChange={handleLogoUpload} className="text-xs text-gray-500" />
+                    <input type="file" aria-label="Logo image for the center of the QR code" accept="image/*" onChange={handleLogoUpload} className="text-xs text-gray-500" />
                     {logoFile && <button onClick={() => setLogoFile(null)} className="text-xs text-red-500 hover:underline">Remove</button>}
                   </div>
                 </div>
@@ -561,7 +561,7 @@ export default function QrGenerator({
                   <span className="text-xs bg-gradient-to-r from-indigo-500 to-purple-500 text-white px-2 py-0.5 rounded-full">PRO</span>
                 </div>
                 <p className="text-xs text-gray-500 mb-2">One URL per line. Download them as a ZIP. Paste the list, there&apos;s no spreadsheet upload.</p>
-                <textarea className={inputClass} rows={5} value={bulkText} onChange={e => setBulkText(e.target.value)} placeholder="https://site1.com&#10;https://site2.com&#10;https://site3.com" />
+                <textarea aria-label="URLs to encode, one per line" className={inputClass} rows={5} value={bulkText} onChange={e => setBulkText(e.target.value)} placeholder="https://site1.com&#10;https://site2.com&#10;https://site3.com" />
                 <button onClick={generateBulk} disabled={bulkLoading}
                   className="mt-3 w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold py-2.5 rounded-xl hover:opacity-90 disabled:opacity-50 transition text-sm">
                   {bulkLoading ? "Generating..." : `Generate ${bulkText.split("\n").filter(l => l.trim()).length} QR Codes → ZIP`}
@@ -573,7 +573,7 @@ export default function QrGenerator({
                 <div className="flex items-center gap-3">
                   <span className="text-2xl">📦</span>
                   <div>
-                    <p className="text-sm font-semibold text-gray-800 dark:text-gray-200">Bulk QR Generator <span className="text-indigo-600">— Pro</span></p>
+                    <p className="text-sm font-semibold text-gray-800 dark:text-gray-200">Bulk QR Generator <span className="text-indigo-600 underline">— Pro</span></p>
                     <p className="text-xs text-gray-500">Paste a list of URLs, one per line, and download a ZIP</p>
                   </div>
                 </div>
@@ -588,7 +588,7 @@ export default function QrGenerator({
                 {qrDataUrl ? (
                   <div className="rounded-2xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-700">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={qrDataUrl} alt="QR Code" width={240} height={240} className="block" style={{ imageRendering: "pixelated" }} />
+                    <img src={qrDataUrl} alt="Generated QR code for the content you entered" width={240} height={240} className="block" style={{ imageRendering: "pixelated" }} />
                   </div>
                 ) : (
                   <div className="w-48 h-48 rounded-2xl bg-gray-50 dark:bg-gray-800 flex flex-col items-center justify-center text-gray-400 gap-2">
@@ -723,6 +723,7 @@ export default function QrGenerator({
                   value={restoreEmail}
                   onChange={(e) => setRestoreEmail(e.target.value)}
                   placeholder="you@email.com"
+                  aria-label="Email from your Stripe receipt"
                   className={inputClass}
                 />
                 <button type="submit" disabled={restoreLoading}

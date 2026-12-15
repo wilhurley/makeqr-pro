@@ -84,9 +84,9 @@ export default async function UseCasePage({ params }: Props) {
         </div>
 
         <p className="mt-8 text-sm">
-          <Link href="/" className="text-indigo-600 hover:underline">Back to the generator</Link>
+          <Link href="/" className="text-indigo-600 underline">Back to the generator</Link>
           {" · "}
-          <Link href="/best-practices" className="text-indigo-600 hover:underline">QR code best practices</Link>
+          <Link href="/best-practices" className="text-indigo-600 underline">QR code best practices</Link>
         </p>
       </article>
 

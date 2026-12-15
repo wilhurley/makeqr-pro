@@ -45,7 +45,7 @@ export default function HomePage() {
           <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-2">Printing tips</h2>
           <p className="leading-relaxed">
             Use a dark color on a light background, leave a blank margin around the code, and print it big enough for the distance. Try a sample on two phones before you print a stack. The longer version is on the{" "}
-            <Link href="/best-practices" className="text-indigo-600 hover:underline">best practices</Link> page.
+            <Link href="/best-practices" className="text-indigo-600 underline">best practices</Link> page.
           </p>
         </section>
 

@@ -53,7 +53,7 @@ export default function RefundPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Contact</h2>
             <p>
-              Email <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600">{SUPPORT_EMAIL}</a> with the email
+              Email <a href={`mailto:${SUPPORT_EMAIL}`} className="text-indigo-600 underline">{SUPPORT_EMAIL}</a> with the email
               on your Stripe receipt and the charge date.
             </p>
           </section>

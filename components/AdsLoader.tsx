@@ -2,7 +2,7 @@
 
 import Script from "next/script";
 import { useEffect, useState } from "react";
-import { ADSENSE_SRC, isCheckoutReturn, shouldLoadAds } from "@/lib/ads";
+import { ADSENSE_SRC, isCheckoutReturn, requestNonPersonalizedAds, shouldLoadAds } from "@/lib/ads";
 import { PENDING_SESSION_KEY } from "@/lib/activation";
 
 /**
@@ -24,7 +24,10 @@ export default function AdsLoader() {
       .then(async (res) => ({ ok: res.ok, body: await res.json().catch(() => null) }))
       .catch(() => null)
       .then((response) => {
-        if (!cancelled && shouldLoadAds(search, response, pending)) setLoad(true);
+        if (!cancelled && shouldLoadAds(search, response, pending)) {
+          requestNonPersonalizedAds(window as unknown as Parameters<typeof requestNonPersonalizedAds>[0]);
+          setLoad(true);
+        }
       });
     return () => { cancelled = true; };
   }, []);
