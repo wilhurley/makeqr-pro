@@ -51,6 +51,7 @@ export default function PrivacyPage() {
               <li><strong>Restore Pro by email (when available):</strong> the email you type, used only to look up your Stripe purchase and, if it matches, email you a one-time sign-in link. We don&apos;t tell anyone whether an email has Pro.</li>
               <li><strong>Cookies:</strong> a signed cookie that remembers you&apos;re on Pro (<code>qr_pro</code>), a billing cookie (<code>qr_billing</code>), and browser storage for your color and type settings.</li>
               <li><strong>Server logs</strong> from our hosting providers (Vercel, Cloudflare): IP address, browser type, pages requested and time, kept by those providers under their own retention policies.</li>
+              <li><strong>Cloudflare Web Analytics</strong> loads on this site to measure traffic in aggregate. Cloudflare says it doesn&apos;t use cookies or localStorage for this and doesn&apos;t fingerprint individuals by IP address, User Agent or other data.</li>
               <li><strong>Email you send us.</strong></li>
             </ul>
           </section>
