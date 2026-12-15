@@ -51,6 +51,7 @@ export default function PrivacyPage() {
               <li><strong>Restore Pro by email (when available):</strong> the email you type, used only to look up your Stripe purchase and, if it matches, email you a one-time sign-in link. We don&apos;t tell anyone whether an email has Pro.</li>
               <li><strong>Cookies:</strong> a signed cookie that remembers you&apos;re on Pro (<code>qr_pro</code>), a billing cookie (<code>qr_billing</code>), and browser storage for your color and type settings.</li>
               <li><strong>Server logs</strong> from our hosting providers (Vercel, Cloudflare): IP address, browser type, pages requested and time, kept by those providers under their own retention policies.</li>
+              <li><strong>Cloudflare Web Analytics</strong> loads on this site to measure traffic in aggregate. Cloudflare says it doesn&apos;t use cookies or localStorage for this and doesn&apos;t fingerprint individuals by IP address, User Agent or other data.</li>
               <li><strong>Email you send us.</strong></li>
             </ul>
           </section>
@@ -59,9 +60,9 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-3">Advertising (free pages only)</h2>
             <p>Free pages show Google AdSense ads. Pro users don&apos;t load the ad script.</p>
             <ul className="list-disc pl-5 space-y-1 mt-3">
-              <li>We ask Google to show only non-personalized ads on this site (<code>requestNonPersonalizedAds=1</code>). Ads are based on the page you are viewing, not on your browsing history.</li>
-              <li>Google may still use cookies or similar technology for ad delivery, frequency capping and reporting. See <a href="https://policies.google.com/technologies/ads" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">how Google uses data from sites that use its services</a>.</li>
-              <li>You can opt out of personalized advertising at <a href="https://adssettings.google.com" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a> or <a href="https://www.aboutads.info" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.</li>
+              <li>Free pages show Google AdSense ads that are not personalized. Google chooses them from the page and your rough location, not your browsing history (we set <code>requestNonPersonalizedAds=1</code>). Google still uses cookies to limit how often an ad shows and to count ads.</li>
+              <li>See <a href="https://policies.google.com/technologies/ads" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">how Google uses data from sites that use its services</a>.</li>
+              <li>You can manage Google ad settings at <a href="https://adssettings.google.com" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a> or <a href="https://www.aboutads.info" className="text-indigo-600 underline" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.</li>
               <li>If you&apos;re in the EEA, the UK or Switzerland, or we can&apos;t tell where you are, we don&apos;t load Google AdSense at all. You see no ads, and no ad cookies are set.</li>
             </ul>
           </section>
@@ -75,7 +76,7 @@ export default function PrivacyPage() {
               <li>To prevent abuse.</li>
               <li>To show ads on free pages.</li>
             </ul>
-            <p className="mt-3">We <strong>don&apos;t sell or share</strong> your personal information.</p>
+            <p className="mt-3">We don&apos;t sell your personal information, and we don&apos;t share it for cross-context behavioral advertising.</p>
           </section>
 
           <section>
