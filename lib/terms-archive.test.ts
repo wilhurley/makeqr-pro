@@ -74,11 +74,13 @@ describe("archived Terms: old text unchanged byte-for-byte apart from the banner
     assert.match(termsD4Markdown(), /Version 2026-10-24-d4 · Effective October 24, 2026 · Ridgeline Apps LLC \(Ohio\) · wil@ridgelineapps\.us/);
     assert.equal(TERMS_D4_SOURCE.match(/wil@ridgelineapps\.us/g)?.length, 6);
   });
-  it("current Terms are d5 and differ from d4 only in the contact address and version label", () => {
+  it("current Terms are d5 and differ from d4 only in the contact address, mailing address and version label", () => {
     const md = termsMarkdown({ pro: "$3.99" });
     assert.match(md, /Version 2026-10-24-d5 · Effective October 24, 2026/);
     const expected = termsD4Markdown()
       .replaceAll("wil@ridgelineapps.us", "support@ridgelineapps.us")
+      .replace("limited liability company, Wheelersburg", "limited liability company, PO Box 172, Wheelersburg")
+      .replace("Ridgeline Apps LLC, Wheelersburg", "Ridgeline Apps LLC, PO Box 172, Wheelersburg")
       .replace("Version 2026-10-24-d4 ·", "Version 2026-10-24-d5 ·");
     assert.equal(md, expected);
   });
